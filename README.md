@@ -10,7 +10,7 @@ Made by Stefan Ivić, founder of [Broworks](https://www.broworks.net), a senior 
 
 ## Get the Paper file
 
-**[Open the Paper file →](PAPER_SHARE_LINK)** and duplicate it into your own Paper workspace.
+**[Open the Paper file →] https://app.paper.design/file/01M9FYQXWZWGFAPEWHKT0W350T/PaG ** and duplicate it into your own Paper workspace.
 
 The file has five pages, set up in the order you'd work through a real project:
 
