@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Example section — Paper Starter Kit by Stefan Ivic</title>
+  <link rel="stylesheet" href="../tokens/variables.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      font-family: var(--font-body), sans-serif;
+      color: var(--color-scheme-1-text);
+      background: var(--color-scheme-1-background);
+      -webkit-font-smoothing: antialiased;
+    }
+    .padding-global { padding-inline: var(--spacing-global); }
+    .container-small { max-width: var(--container-small); margin-inline: auto; }
+    .padding-section-medium { padding-block: var(--spacing-section-medium); }
+
+    .example-section_content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--spacing-medium);
+    }
+    .example-section_image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-xsmall);
+      background: linear-gradient(135deg, var(--color-neutral-lightest), var(--color-secondary-light));
+    }
+    .heading-style-h2 {
+      font-family: var(--font-heading), sans-serif;
+      font-size: var(--text-h2);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--leading-heading);
+    }
+    .text-highlight {
+      font-family: var(--font-highlight), serif;
+      font-style: italic;
+      font-weight: var(--font-weight-heavy);
+    }
+    .text-size-large {
+      font-size: var(--text-large);
+      line-height: var(--leading-body);
+    }
+    .button {
+      display: inline-block;
+      padding: var(--spacing-small) var(--spacing-medium);
+      border-radius: var(--radius-xlarge);
+      background: var(--color-neutral-darkest);
+      color: var(--color-white);
+      font-size: var(--text-large);
+      line-height: var(--leading-heading-small);
+      text-decoration: none;
+    }
+    .button:hover { background: var(--color-neutral-darker); }
+    .button:focus-visible { outline: 3px solid var(--color-brand-yellow); outline-offset: 2px; }
+
+    @media (max-width: 767px) {
+      .padding-global { padding-inline: var(--spacing-small); }
+      .padding-section-medium { padding-block: var(--spacing-large); }
+      .heading-style-h2 { font-size: var(--text-h2-mobile); }
+      .text-size-large { font-size: var(--text-medium); }
+    }
+  </style>
+</head>
+<body>
+  <section class="section_example">
+    <div class="padding-global">
+      <div class="container-small">
+        <div class="padding-section-medium">
+          <div class="example-section_content">
+            <div class="example-section_image" role="img" aria-label="Placeholder image"></div>
+            <h2 class="heading-style-h2">This is the <span class="text-highlight">section</span> title</h2>
+            <p class="text-size-large">A short paragraph that sits under the title. Every color, size and spacing value on this page comes from tokens/variables.css.</p>
+            <a class="button" href="#">Button text</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

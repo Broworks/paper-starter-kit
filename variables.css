@@ -1,0 +1,111 @@
+/*
+ * Paper Starter Kit by Stefan Ivic — design tokens
+ * Exported from the Paper file. Names follow Finsweet's Client-First conventions,
+ * so they map 1:1 to Webflow variables.
+ * Fonts (Google Fonts): Poppins 300–900, Playfair Display 900 italic
+ */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+:root {
+  /* Color — primitives */
+  --color-white: #FFFFFF;
+  --color-neutral-lightest: #C2D7E0;
+  --color-neutral-lighter: #A1C0CF;
+  --color-neutral-light: #5D93AC;
+  --color-neutral: #49788E;
+  --color-neutral-dark: #375B6C;
+  --color-neutral-darker: #263F4A;
+  --color-neutral-darkest: #142127;
+  --color-brand-yellow: #FFFA56;
+  --color-secondary-light: #DCD3F7;
+  --color-secondary-dark: #351593;
+
+  /* Color — opacity */
+  --color-neutral-darkest-5: rgb(20 33 39 / 5%);
+  --color-neutral-darkest-10: rgb(20 33 39 / 10%);
+  --color-neutral-darkest-20: rgb(20 33 39 / 20%);
+  --color-white-5: rgb(255 255 255 / 5%);
+
+  /* Color — scheme 1 */
+  --color-scheme-1-text: var(--color-neutral-darkest);
+  --color-scheme-1-background: var(--color-white);
+  --color-scheme-1-foreground: var(--color-white);
+  --color-scheme-1-border: var(--color-neutral-darkest);
+  --color-scheme-1-accent: var(--color-brand-yellow);
+
+  /* Font families */
+  --font-heading: "Poppins";
+  --font-body: "Poppins";
+  --font-highlight: "Playfair Display";
+
+  /* Font sizes — body */
+  --text-tiny: 12px;
+  --text-small: 14px;
+  --text-regular: 16px;
+  --text-medium: 18px;
+  --text-large: 20px;
+
+  /* Font sizes — headings (desktop / mobile) */
+  --text-h1: 56px;
+  --text-h1-mobile: 40px;
+  --text-h2: 48px;
+  --text-h2-mobile: 36px;
+  --text-h3: 40px;
+  --text-h3-mobile: 32px;
+  --text-h4: 32px;
+  --text-h4-mobile: 24px;
+  --text-h5: 24px;
+  --text-h5-mobile: 20px;
+  --text-h6: 20px;
+  --text-h6-mobile: 18px;
+
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-heavy: 900;
+
+  /* Letter spacing & line height */
+  --tracking-normal: 0em;
+  --leading-heading: 120%;       /* H1–H3 */
+  --leading-heading-h4: 130%;    /* H4 desktop */
+  --leading-heading-small: 140%; /* H5–H6, H4 mobile */
+  --leading-body: 150%;          /* all body sizes */
+
+  /* Opacity */
+  --opacity-5: 5%;
+  --opacity-20: 20%;
+
+  /* Breakpoints (Webflow) */
+  --breakpoint-portrait: 479px;
+  --breakpoint-landscape: 767px;
+  --breakpoint-tablet: 991px;
+  --breakpoint-desktop: 1440px;
+
+  /* Containers (Client-First) */
+  --container-small: 768px;
+  --container-medium: 1024px;
+  --container-large: 1312px;
+
+  /* Spacing (Client-First) */
+  --spacing-tiny: 2px;
+  --spacing-xxsmall: 4px;
+  --spacing-xsmall: 8px;
+  --spacing-small: 16px;
+  --spacing-medium: 32px;
+  --spacing-large: 48px;
+  --spacing-global: 64px;
+  --spacing-section-medium: 80px;
+  --spacing-section-large: 128px;
+
+  /* Radius */
+  --radius-xsmall: 12px;
+  --radius-small: 14px;
+  --radius-xmedium: 16px;
+  --radius-medium: 18px;  /* small buttons */
+  --radius-xlarge: 24px;  /* large buttons */
+  --radius-huge: 48px;
+}
